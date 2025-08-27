@@ -1,0 +1,26 @@
+[
+  {
+    "AccountType": "Savings",
+    "AccountNumber": 48033902,
+    "Name": "harika",
+    "DOB": "2000-09-09T00:00:00",
+    "PAN": "ABCDE1234A",
+    "Balance": 622
+  },
+  {
+    "AccountType": "Current",
+    "AccountNumber": 38201217,
+    "Name": "Harshitha",
+    "DOB": "2004-04-26T00:00:00",
+    "PAN": "ABCDE2345A",
+    "Balance": 555
+  },
+  {
+    "AccountType": "Savings",
+    "AccountNumber": 86644422,
+    "Name": "Shruthi",
+    "DOB": "2000-09-23T00:00:00",
+    "PAN": "ABCDE4567A",
+    "Balance": 0
+  }
+]
