@@ -22,5 +22,13 @@
     "DOB": "2000-09-23T00:00:00",
     "PAN": "ABCDE4567A",
     "Balance": 0
+  },
+  {
+    "AccountType": "Savings",
+    "AccountNumber": 72102331,
+    "Name": "Hari",
+    "DOB": "2001-09-23T00:00:00",
+    "PAN": "ABCDE6789S",
+    "Balance": 0
   }
 ]
